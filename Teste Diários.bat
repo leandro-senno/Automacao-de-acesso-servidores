@@ -4,22 +4,22 @@ setlocal
 :: ==============================
 :: Caminhos de rede
 :: ==============================
-set "CAMINHO1=\\ecfs"
-set "CAMINHO2=\\dcleots1"
-set "CAMINHO3=\\dcwmstms"
-set "CAMINHO4=\\dcleoslice"
-set "CAMINHO5=\\dcleoslice02"
-set "CAMINHO6=\\dcps1"
-set "CAMINHO7=\\dcps2"
-set "CAMINHO8=\\dcps3"
-set "CAMINHO9=\\dcps4"
-set "CAMINHO10=\\lj2700dc"
+set "CAMINHO1=\\pasta"
+set "CAMINHO2=\\pasta"
+set "CAMINHO3=\\pasta"
+set "CAMINHO4=\\pasta"
+set "CAMINHO5=\\pasta"
+set "CAMINHO6=\\pasta"
+set "CAMINHO7=\\pasta"
+set "CAMINHO8=\\pasta"
+set "CAMINHO9=\\pasta"
+set "CAMINHO10=\\pasta"
 
 :: ==============================
 :: Sites
 :: ==============================
-set "SITE1=https://redeleo.leomadeiras.com.br/?aspxerrorpath=/Login/Login"
-set "SITE2=https://scl4.leomadeiras.com.br/"
+set "SITE1=site"
+set "SITE2=site"
 
 :: ==============================
 :: Executa os acessos a pastas
@@ -98,3 +98,4 @@ echo OK - Acesso a %SITE%
 start "" "%SITE%"
 
 goto :EOF
+
